@@ -9,4 +9,4 @@ See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) fi
 - [Set epub meta fields](Set-EPUB-meta-fields)
 - [Set cover image](Set-cover-image)
 - [Horizontal break](Horizontal-break)
-- Page break
+- [Page break](Page-break)
