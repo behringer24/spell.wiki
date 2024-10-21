@@ -1,5 +1,5 @@
 ## Reference
-See the [Readme.md](https://github.com/behringer24/spell/README.md) file for basic usage and installation
+See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) file for basic usage and installation.
 
 ### Implemented Markdown features
 - headlines
