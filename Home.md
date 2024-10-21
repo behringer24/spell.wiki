@@ -3,7 +3,7 @@ See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) fi
 
 ### Implemented Markdown features
 - [headlines](./Headlines)
-- include images
+- [include images](./Images)
 ### Additional features
 - include other markdown files
 - set epub meta fields
