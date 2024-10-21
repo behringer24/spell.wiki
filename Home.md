@@ -1,0 +1,12 @@
+## Reference
+See the [Readme.md](https://github.com/behringer24/spell/README.md) file for basic usage and installation
+
+### Implemented Markdown features
+- headlines
+- include images
+### Additional features
+- include other markdown files
+- set epub meta fields
+- set cover image
+- horizontal break
+- pagebreak
