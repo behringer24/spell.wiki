@@ -5,7 +5,7 @@ See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) fi
 - [headlines](./Headlines)
 - [include images](./Images)
 ### Additional features
-- include other markdown files
+- [include other markdown files](./Include-other-Markdown-files)
 - set epub meta fields
 - set cover image
 - horizontal break
