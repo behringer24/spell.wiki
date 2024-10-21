@@ -1,12 +1,12 @@
 ## Meta fields
 On the top level - even before your first `# First Headline` you want to have a block which sets the EPUB meta fields, like:
 ```
-![title]("My Booktitle")
-![author]("John Doe")
-![language]("EN")
-![uuid]("18b04cfb-6d81-405f-833f-aa5182212bbb")
-![series]("My Series")
-![entry]("2")
+$[title](My Booktitle)
+$[author](John Doe)
+$[language](EN)
+$[uuid](18b04cfb-6d81-405f-833f-aa5182212bbb)
+$[series](My Series)
+$[entry](2)
 ```
 the name of the meta field in the square brackets have to be all lower case or they won't be identified by *spell*.
 
