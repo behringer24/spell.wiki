@@ -2,7 +2,7 @@
 See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) file for basic usage and installation.
 
 ### Implemented Markdown features
-- headlines
+- [headlines](../Headlines)
 - include images
 ### Additional features
 - include other markdown files
