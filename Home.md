@@ -4,6 +4,7 @@ See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) fi
 ### Implemented Markdown features
 - [Headlines](Headlines)
 - [Include images](Images)
+- [Lists](Lists)
 ### Additional features
 - [Include other markdown files](Include-other-Markdown-files)
 - [Set epub meta fields](Set-EPUB-meta-fields)
@@ -11,3 +12,4 @@ See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) fi
 - [Using custom quotes](Custom-quotes)
 - [Horizontal break](Horizontal-break)
 - [Page break](Page-break)
+- [Typographic special chars](Typographic-special-chars)
