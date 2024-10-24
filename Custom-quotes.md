@@ -20,7 +20,7 @@ The default characters are simple double and single quotes like `"` and `'`.
 ## Using custom quotes
 To use the custom quotes there are four seperate commands available. The goal is to be as easy to read in unencoded mode like all Markdown.
 ```
-Put a text in $"double quotes"$ or $'single quotes'$.
+Put a text in %"double quotes"% or %'single quotes'%.
 ```
 results in the following, if you have defined custome quote chars as shown above:
 ```
