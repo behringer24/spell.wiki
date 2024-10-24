@@ -13,3 +13,4 @@ See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) fi
 - [Horizontal break](Horizontal-break)
 - [Page break](Page-break)
 - [Typographic special chars](Typographic-special-chars)
+- [Comments](Comments)
