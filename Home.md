@@ -4,6 +4,7 @@ See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) fi
 ### Implemented Markdown features
 - [Headlines](Headlines)
 - [Bold and italic](Bold-and-italic)
+- [Code blocks and inline-code](Code-blocks-and-inline-code)
 - [Include images](Images)
 - [Lists](Lists)
 ### Additional features
