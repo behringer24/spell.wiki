@@ -17,5 +17,7 @@ Can be used for warning texts and is decorated with an exclamation mark in an oc
 Write a text block between ```-characters and after the opening write cite, note, info or warn as keywords.
 
 \`\`\` info
+
   This would be the text in the info block
+
 \`\`\`
