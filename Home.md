@@ -5,6 +5,7 @@ See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) fi
 - [Headlines](Headlines)
 - [Bold and italic](Bold-and-italic)
 - [Code blocks and inline-code](Code-blocks-and-inline-code)
+- [Emphasised text blocks](Special-emphasized-text-blocks)
 - [Include images](Images)
 - [Lists](Lists)
 ### Additional features
