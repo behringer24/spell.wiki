@@ -1,4 +1,18 @@
+To custom style you ebook you can provide an extra CSS file that is included after the *spell* default CSS template, so every style can be overwritten. Be aware, that common ebook readers only support a small subset of what is usually possible with CSS.
 
+### Incuding custom CSS files
+
+Custom CSS files can be included via command line while converting your Markdown to EPUB.
+
+Use this as an example how this would be done with the provided example.md on windows:
+
+```
+..\spell.exe -s test.css example.md example.epub
+```
+
+### Default CSS
+
+This is the default CSS inserted automatically in every ebook. Use this as a reference for selectors inside the book:
 
 ``` CSS
 // Default CSS
