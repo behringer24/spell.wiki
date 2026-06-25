@@ -12,6 +12,7 @@ See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) fi
 - [Include other markdown files](Include-other-Markdown-files)
 - [Set epub meta fields](Set-EPUB-meta-fields)
 - [Set cover image](Set-cover-image)
+- [Anchors and internal links](Anchors-and-internal-links)
 - [Using custom quotes](Custom-quotes)
 - [Horizontal break](Horizontal-break)
 - [Page break](Page-break)
