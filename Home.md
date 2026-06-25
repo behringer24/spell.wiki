@@ -19,3 +19,4 @@ See the [Readme.md](https://github.com/behringer24/spell/blob/main/README.md) fi
 - [Typographic special chars](Typographic-special-chars)
 - [Comments](Comments)
 - [Custom styling your EPUB ebook](Custom-styling)
+- [Index creation](Index-creation)
